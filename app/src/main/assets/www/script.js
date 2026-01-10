@@ -1,4 +1,4 @@
-mapboxgl.accessToken = "pk.eyJ1Ijoic3ViaGFtcHJlZXQiLCJhIjoiY2toY2IwejF1MDdodzJxbWRuZHAweDV6aiJ9.Ys8MP5kVTk5P9V2TDvnuDg";
+mapboxgl.accessToken = "YOUR_MAPBOX_TOKEN_HERE"
 
 const landingPage = document.getElementById('landing');
 const appContainer = document.getElementById('app-container');
